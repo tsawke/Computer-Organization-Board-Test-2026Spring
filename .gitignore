@@ -101,3 +101,8 @@ temp/
 *.pth
 *.safetensors
 *.lnk
+
+# Keep the original local files outside the published course materials.
+/build/
+/output/timing_summary.rpt
+/output/utilization.rpt
