@@ -1,4 +1,6 @@
-# EGo1 Artix-7 Board CLI Self-Test
+# Computer Organization Board Test (Spring 2026)
+
+[计算机组成课程](https://github.com/tsawke/Computer-Organization-2026Spring)的 EGo1 Artix-7 开发板自检工程。
 
 这是一套只走命令行的 EGo1 开发板自检工程。`ego1_cli.bat` 调 Vivado batch，Vivado 再执行 `scripts/ego1_vivado.tcl` 完成建工程、综合、实现、生成 bit、JTAG 下载、硬件探测和可选 SPI Flash 镜像生成。
 
@@ -6,15 +8,14 @@
 
 ## 快速使用
 
-在 Windows 命令行或 PowerShell 里进入本目录：
+从仓库根目录打开 Windows 命令提示符，依次构建工程和下载程序。
 
 ```bat
-cd /d D:\workspace\Computer-Organization-2026Spring\Labs\EGO1_Board_Test
 ego1_cli.bat build
 ego1_cli.bat program
 ```
 
-也可以一条命令完成构建和下载：
+也可以一条命令完成构建和下载。
 
 ```bat
 ego1_cli.bat all
