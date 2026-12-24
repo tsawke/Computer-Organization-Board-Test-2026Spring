@@ -1,3 +1,5 @@
+[English](README.en.md)
+
 # Computer Organization Board Test (Spring 2026)
 
 [计算机组成课程](https://github.com/tsawke/Computer-Organization-2026Spring)的 EGo1 Artix-7 开发板自检工程。
